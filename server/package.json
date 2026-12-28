@@ -1,0 +1,14 @@
+{
+  "name": "mazerel-room-server",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Zero-dependency Node 22 WebSocket private friend room server for MAZEREL",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "start": "node room_server.mjs",
+    "test": "node test_room_server.mjs"
+  }
+}
