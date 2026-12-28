@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: mazerel-room-server
+    runtime: docker
+    rootDir: server
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /health
+    envVars:
+      - key: HOST
+        value: 0.0.0.0
+      - key: PORT
+        value: 8787
+    domains:
+      - ws.mazerel.online
